@@ -1,0 +1,328 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Article3"
+             
+             Title="Article Three"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,25" Spacing="22" HorizontalOptions="Center" MaximumWidthRequest="700">
+
+            <Label Text="ARTICLE 3 – STUDENT RIGHTS, CODE OF CONDUCT, AND DISCIPLINARY MATTERS" 
+                   FontSize="15" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"/>
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 1" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="STUDENT RIGHTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Every student enrolled at the Philippine Women's University enjoys basic rights recognized by the institution, national laws, and educational frameworks. These rights are fundamental to fostering a progressive academic environment:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. The right to receive relevant, quality, and competent instruction in line with current national training guidelines and global university standards." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. The right to be guided by competent faculty mentors who offer constructive, unbiased feedback on academic and practical performance metrics." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. The right to full access to updated educational infrastructures, including academic libraries, computing facilities, and specialized training laboratories." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. The right to organize or join official student assemblies, interest clubs, or cultural groups recognized by the Office of Student Affairs (OSA)." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="5. The right to due process in all disciplinary procedures, including the right to be informed of specific complaints, present witness statements, and appeal institutional decisions to higher administrative bodies." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 2" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="STUDENT RESPONSIBILITIES AND CODE OF CONDUCT" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Concomitant with their institutional rights, students accept specific behavioral responsibilities intended to maintain campus order, moral solidarity, and respect for individual differences:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. To uphold the academic standards and values of the University by executing assignments, tests, and research projects with complete personal integrity." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. To respect the authority of the University administration, faculty members, and campus security staff, complying with lawful directives and school procedures." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. To wear the official prescribed uniform proudly and cleanly on campus premises, displaying the validated student identification card (ID) visibly at all times upon entry." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. To preserve school properties, buildings, furniture, and laboratory equipment, taking accountability for intentional damage or structural disruptions caused." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="5. To refrain from behavior that compromises the physical, moral, or psychological well-being of fellow students, including any forms of bullying, intimidation, or harassment." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 3" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="UNIFORM AND GROOMING DIRECTIVES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The official uniform represents the institutional heritage of PWU. Compliance with uniform regulations is checked daily at all school entry points:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="6">
+                    <Label Text="• For Female Students: The official prescribed blouse with school patch, paired with the designated skirt length (must not be higher than 2 inches above the kneecap), and plain black closed shoes." FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• For Male Students: The standard barong or designated polo with the official patch, paired with dark slacks (skinny jeans or frayed bottoms are strictly prohibited), and black leather shoes." FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Wash Days / Casual Days: Students may wear non-uniform clothes only on designated wash days. Frayed jeans, midriff tops, sleeveless shirts, short shorts, and open slippers are barred from campus entry." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Grooming and Haircuts: Hair must be cleanly maintained. Eccentric hair colors or unconventional cuts are subject to guidance intervention. Male students must keep hair clean and trimmed above the collar line." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 4" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="CLASSIFICATION OF OFFENSES AND PENALTIES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Infractions of the Student Code of Conduct are classified under Minor, Major, or Less Grave categories based on severity and intent. Penalties are systematically enforced following due process review:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <Label Text="1. Minor Offenses" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,5,0,0"/>
+                <Border Stroke="#D3D3D3" StrokeThickness="1" Margin="15,0,0,5" BackgroundColor="#FAF9F5" Padding="12">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="• First failure to wear the prescribed uniform or ID card visibly." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Littering or failing to maintain basic sanitation inside classrooms or comfort rooms." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Creating minor audio-visual or electronic noise disruptions in hallways during class hours." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• PENALTY: Verbal warning for the first instance; written reprimand and parent notification for consecutive repetitions." FontAttributes="Bold" FontSize="13" TextColor="#555" Margin="0,5,0,0"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label Text="2. Major Offenses" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,5,0,0"/>
+                <Border Stroke="#D3D3D3" StrokeThickness="1" Margin="15,0,0,5" BackgroundColor="#FFF5F5" Padding="12">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="• Academic Dishonesty: Cheating during periodic examinations, plagiarizing formal papers, or falsifying research documents." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Forgery: Tampering with or altering official school forms, report cards, registration slips, or diagnostic permits." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Theft: Damaging, micro-vandalizing, or stealing institutional or individual property on campus." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• PENALTY: Suspensions ranging from 3 to 15 school days, combined with automated grade invalidations for affected testing modules." FontAttributes="Bold" FontSize="13" TextColor="#A32626" Margin="0,5,0,0"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label Text="3. Grave / Expulsion Offenses" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,5,0,0"/>
+                <Border Stroke="#A32626" StrokeThickness="1" Margin="15,0,0,5" BackgroundColor="#FFF0F0" Padding="12">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="• Hazing: Organizing, conducting, or participating in violent initiation rituals associated with unauthorized fraternities or sororities." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Illegal Substances: Possession, distribution, or consumption of prohibited narcotics or alcoholic beverages inside university parameters." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Assault: Physical battery or armed violence committed against any fellow learner, professor, or staff personnel." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• PENALTY: Immediate non-readmission, exclusion, or formal expulsion from the University roll of students." FontAttributes="Bold" FontSize="13" TextColor="#A32626" Margin="0,5,0,0"/>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 5" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="THE DISCIPLINARY BOARD AND DUE PROCESS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The Student Disciplinary Board (SDB) is convened to investigate major or grave infractions. All hearings are managed under strict parameters of educational confidentiality and justice:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="6">
+                    <Label Text="1. Filing of Complaint: A formal written statement details the infraction and is filed before the Director of Student Affairs." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Issuance of Notice: The student respondent and their parent or legal guardian receive a written notification detailing the charges within three working days." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Administrative Evaluation: The board conducts fact-finding sessions, reviewing visual evidence or verified witness statements." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. Formal Resolution: The board issues its final recommendation to the Office of the President for final executive validation." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,30">
+                <Label Text="Section 6" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="GRIEVANCE MECHANISMS AND INTERVENTION PATHWAYS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="When conflicts arise between students, or between a student and an academic unit, the institution provides formal grievance resolution pathways to restore harmony:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="• Level 1: Peer Level Mediation – Initial minor issues can be routed through the Guidance Office’s Peer Counseling network for amicable resolution." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Level 2: Departmental Level Mediation – If a dispute involves academic marking evaluations or instructional issues, the student files an analytical appeal before their respective Dean or Program Head." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Level 3: Institutional Level Grievance Committee – Major multi-party disputes are brought before a formal tripartite grievance committee consisting of student council representatives, faculty union delegates, and an administrative chairperson." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 7" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="DRUG-FREE CAMPUS POLICY AND COMPLIANCE" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="In compliance with Republic Act No. 9165, otherwise known as the Comprehensive Dangerous Drugs Act of 2002, and relevant CHED and DepEd memoranda, the University maintains a strict drug-free campus environment to safeguard the physical and mental well-being of the academic community:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. Mandatory Random Drug Testing: The University reserves the right to conduct mandatory, unannounced random drug testing among students across all levels. Expenses for initial random screening parameters are integrated into institutional administrative provisions." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Testing Protocols: Random selection is managed through an automated system to guarantee absolute impartiality. Testing is carried out by a drug testing laboratory accredited by the Department of Health (DOH) in coordination with the institutional health clinic." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Handling Positive Results: If a student tests positive in the initial screening, a confirmatory test will be conducted on the same sample. A confirmed positive result will not automatically cause expulsion but will trigger immediate guidance intervention, parental conferencing, and a mandatory rehabilitation program as prescribed by the Disciplinary Board." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. Refusal to Comply: Any student who refuses to undergo the mandatory random drug testing without valid medical or legal justification shall be placed on immediate academic probation, and the matter will be elevated directly to the Student Disciplinary Board for proper sanction routing." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,30">
+                <Label Text="Section 8" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="COMPLIANCE WITH ANTI-HAZING AND ANTI-BULLYING LAWS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The University implements a zero-tolerance framework against any form of physical violence, psychological intimidation, or systemic harassment inside or outside campus boundaries:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="• Republic Act No. 11053 (Anti-Hazing Act of 2018): All forms of hazing in connection with initiation rites of fraternities, sororities, or student organizations are completely banned. Any student found organizing, participating, or intentionally witnessing hazing activities will face immediate expulsion, without prejudice to criminal prosecution under national laws." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Republic Act No. 10627 (Anti-Bullying Act): The school strictly prohibits physical, verbal, social, or electronic (cyberbullying) actions that cause psychological distress, fear, or academic disruption to fellow learners. This applies to activities on campus, school-sponsored events, or digital platforms that impact the school environment." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Reporting and Protection: Victims or witnesses of bullying or hazing are encouraged to report instances to the Office of Student Affairs or the Guidance Office. The University guarantees strict confidentiality and protective measures for reporters during the factual review and investigation cycle." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 9" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="DISCIPLINARY MATRIX AND PROGRESSIVE SANCTIONS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The following matrix guides the administration in implementing progressive disciplinary actions for specific behavioral deviations:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <Label Text="Disciplinary Action Reference Table" FontSize="12" FontAttributes="Bold" TextColor="#555" Margin="15,0,0,0"/>
+                <Grid Margin="15,0,0,15" BackgroundColor="#E5E5E5" RowSpacing="1" ColumnSpacing="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+
+                    <BoxView BackgroundColor="#555555" Grid.ColumnSpan="4" Grid.Row="0"/>
+                    <Label Text="Nature of Offense" Grid.Row="0" Grid.Column="0" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center" VerticalOptions="Center"/>
+                    <Label Text="1st Offense" Grid.Row="0" Grid.Column="1" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center" VerticalOptions="Center"/>
+                    <Label Text="2nd Offense" Grid.Row="0" Grid.Column="2" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center" VerticalOptions="Center"/>
+                    <Label Text="3rd Offense" Grid.Row="0" Grid.Column="3" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center" VerticalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="4"/>
+                    <Label Text="Non-wearing of uniform, ID, or improper grooming configuration" Grid.Row="1" Grid.Column="0" Padding="6" FontSize="12.5" VerticalOptions="Center"/>
+                    <Label Text="Verbal Warning &amp; Documentation" Grid.Row="1" Grid.Column="1" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Written Reprimand to Guidance" Grid.Row="1" Grid.Column="2" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Parent Conference &amp; 1-Day Suspension" Grid.Row="1" Grid.Column="3" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center" TextColor="#A32626"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="2" Grid.ColumnSpan="4"/>
+                    <Label Text="Unseemly or scandalous public display of affection (PDA) on campus" Grid.Row="2" Grid.Column="0" Padding="6" FontSize="12.5" VerticalOptions="Center"/>
+                    <Label Text="Parent Conference &amp; Counseling" Grid.Row="2" Grid.Column="1" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="3-Day Campus Community Service" Grid.Row="2" Grid.Column="2" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="5-Day Suspension / Disciplinary Probation" Grid.Row="2" Grid.Column="3" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center" TextColor="#A32626"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="4"/>
+                    <Label Text="Engaging in card games or minor gambling activities inside rooms" Grid.Row="3" Grid.Column="0" Padding="6" FontSize="12.5" VerticalOptions="Center"/>
+                    <Label Text="Written Warning &amp; Parent Notice" Grid.Row="3" Grid.Column="1" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="3-Day Alternative School Service" Grid.Row="3" Grid.Column="2" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Strict Academic Suspension (5 Days)" Grid.Row="3" Grid.Column="3" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center" TextColor="#A32626"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="4" Grid.ColumnSpan="4"/>
+                    <Label Text="Gross vandalism, defacing walls, or breaking laboratory equipment" Grid.Row="4" Grid.Column="0" Padding="6" FontSize="12.5" VerticalOptions="Center"/>
+                    <Label Text="Restitution of Damage + Warning" Grid.Row="4" Grid.Column="1" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Restitution + 5-Day Suspension" Grid.Row="4" Grid.Column="2" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Exclusion / Recommendation for Drop" Grid.Row="4" Grid.Column="3" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center" FontAttributes="Bold" TextColor="#A32626"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="5" Grid.ColumnSpan="4"/>
+                    <Label Text="Entering campus under the influence of alcohol or carrying liquor" Grid.Row="5" Grid.Column="0" Padding="6" FontSize="12.5" VerticalOptions="Center"/>
+                    <Label Text="Parent Conference + 3-Day Suspension" Grid.Row="5" Grid.Column="1" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="7-Day Suspension + Rehab Directive" Grid.Row="5" Grid.Column="2" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="Formal Dismissal / Non-Readmission" Grid.Row="5" Grid.Column="3" Padding="6" FontSize="12.5" HorizontalOptions="Center" VerticalOptions="Center" HorizontalTextAlignment="Center" FontAttributes="Bold" TextColor="#A32626"/>
+                </Grid>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 10" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="DISCIPLINARY CLEARANCE AND OFF-CAMPUS INFRACTIONS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="a. Scope of Institutional Jurisdiction" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="The disciplinary jurisdiction of the University extends beyond the physical layout of the campus. Students representing the institution or wearing the official uniform off-campus are bound by the same code of conduct. Any actions that damage the reputation, honor, or identity of the University in public forums, social media channels, or off-site events will be treated with the same weight as on-campus infractions." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,5"/>
+
+                    <Label Text="b. Disciplinary Clearance Validation" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="A clean disciplinary clearance is a mandatory tracking requirement for student transitions, including applications for cross-enrollment, internships, industry immersions, and graduation processes. The Office of Student Affairs will withhold the approval of Good Moral Certificates and related clearance documents for any student with unresolved disciplinary cases or unserved suspension schedules." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,5"/>
+
+                    <Label Text="c. Execution of Community Service and Restitution" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Sanctions involving alternative school service or community work must be monitored and signed off by the physical facilities office, campus library, or assigning departmental unit. Failure to complete the designated hours within the specified semester timeline will automatically carry over the penalty as an active clearing deficiency for the following term." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,30">
+                <Label Text="Section 11" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="AMENDMENTS, SEPARABILITY, AND EFFECTIVITY" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="1. Continuous Policy Review: The provisions contained within this student handbook are subject to periodic review and amendments by the University Administrative Council to align with changing educational guidelines from DepEd, TESDA, and CHED." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Separability Clause: If any portion, section, or specific clause of this handbook is declared invalid or unconstitutional by a competent court or national authority, the remaining provisions shall continue to be in full force and effect." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Institutional Effectivity: These updated rules of conduct, operational policies, and academic guidelines apply to all enrolled students upon formal publication and distribution of this handbook layout." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 12" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="STUDENT RECORDS AND DATA PRIVACY ACT COMPLIANCE" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="In accordance with Republic Act No. 10173, otherwise known as the Data Privacy Act of 2012, the Philippine Women's University is committed to protecting the personal, sensitive, and academic data of all enrolled students:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. Consent for Data Processing: By enrolling in the University, students (and their parents/legal guardians for minors) grant institutional authorization to collect, store, and process personal data necessary for admissions, academic grading, tracking, financial accounts, and regulatory reporting." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Third-Party Disclosures: No personal or academic records—including grades, disciplinary logs, or contact information—will be disclosed to third parties without the express written consent of the student, except when required by valid legal orders, law enforcement requests, or regulatory mandates from CHED, DepEd, or TESDA." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Access Rights: Students maintain the right to inspect their academic profiles, verify data accuracy, and request correction of clerical errors through a formal request routing process addressed to the University Data Protection Officer (DPO)." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="15" Margin="0,10,0,40" BackgroundColor="#FAF9F5" Padding="15">
+                <Border Stroke="#8B1E1E" StrokeThickness="1" Padding="15" BackgroundColor="White">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="STUDENT ACKNOWLEDGMENT AND COMPLIANCE COMMITMENT" 
+                               FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+
+                        <Label Text="I hereby acknowledge that I have received, read, and fully understood the regulations, institutional policies, academic grading metrics, and disciplinary codes of conduct outlined within this PWU Student Handbook." 
+                               HorizontalTextAlignment="Justify" FontSize="13" TextColor="#333"/>
+
+                        <Label Text="By maintaining my active enrollment status, I pledge to honor the legacy of the University, dress according to the prescribed grooming frameworks, protect campus property, and behave with personal and academic integrity at all times." 
+                               HorizontalTextAlignment="Justify" FontSize="13" TextColor="#333"/>
+
+                        <Grid Margin="0,20,0,5" RowSpacing="25">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <VerticalStackLayout Grid.Row="0" Grid.Column="0" HorizontalOptions="Center" Spacing="2">
+                                <BoxView Color="Black" HeightRequest="1" WidthRequest="180"/>
+                                <Label Text="Student Signature over Printed Name" FontSize="11" HorizontalOptions="Center" TextColor="#555"/>
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout Grid.Row="0" Grid.Column="1" HorizontalOptions="Center" Spacing="2">
+                                <BoxView Color="Black" HeightRequest="1" WidthRequest="120"/>
+                                <Label Text="Date Signed" FontSize="11" HorizontalOptions="Center" TextColor="#555"/>
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" HorizontalOptions="Center" Spacing="2">
+                                <BoxView Color="Black" HeightRequest="1" WidthRequest="220"/>
+                                <Label Text="Parent / Legal Guardian Signature over Printed Name" FontSize="11" HorizontalOptions="Center" TextColor="#555"/>
+                            </VerticalStackLayout>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

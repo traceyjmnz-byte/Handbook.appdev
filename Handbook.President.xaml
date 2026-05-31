@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.President"
+             
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,25" Spacing="15" HorizontalOptions="Center" MaximumWidthRequest="600">
+
+            <Grid ColumnDefinitions="125, *" ColumnSpacing="15" Margin="0,5,0,5">
+
+                <Border Stroke="#D3D3D3" StrokeThickness="1" HorizontalOptions="Center" VerticalOptions="Start">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="2"/>
+                    </Border.StrokeShape>
+                    <Image Source="president.jpg" 
+                           HeightRequest="140" 
+                           WidthRequest="110" 
+                           Aspect="AspectFill"/>
+                </Border>
+
+                <Label Grid.Column="1" 
+                       LineHeight="1.4"
+                       FontSize="13.5"
+                       TextColor="#222222"
+                       HorizontalTextAlignment="Justify">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="W" FontSize="24" FontAttributes="Bold" TextColor="#8B1E1E"/>
+                            <Span Text="elcome to PWU. You are all heirs to a noble enterprise. Founded almost 100 years ago, the school's mission is to provide Filipinos with the best education that prepares them for civic and moral responsibility in a strong and independent Republic, train them to successfully combine family life and career, and give them the skills for the active participation in the community." />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Grid>
+
+            <VerticalStackLayout Spacing="15">
+
+                <Label Text="The founders sought to bridge the division of modern life; between the domestic and the political, between the home and the professional life. They recognized the family, and the role of women in them, as fundamental site of intervention for community development, and national progress. From this experience, the University has dedicated itself to a holistic framework for personal and community development that acknowledges the contribution of each academic field and discipline, as well as co-curricular activities, in the formation of individuals and communities. We seek to build a culture of peace in the world by developing among you, our students, the PWU orientation towards cosmopolitanism, environmental stewardship, gender empowerment, self-reflexivity, critical thinking, and pride in our national heritage, as extensions of the PWU core values of personal integrity, family solidarity, civic consciousness, and leadership in one's profession."
+                       LineHeight="1.4"
+                       FontSize="13.5"
+                       TextColor="#222222"
+                       HorizontalTextAlignment="Justify"/>
+
+                <Label Text="As PWU moves to its centennial in 2019, it hopes to strengthen the culture of inquiry and research among the faculty and students, promote technology-enhanced instruction, and further develop the interaction of research, instruction, and community engagement towards nation-building."
+                       LineHeight="1.4"
+                       FontSize="13.5"
+                       TextColor="#222222"
+                       HorizontalTextAlignment="Justify"/>
+
+                <Label Text="This is the challenge to which you have been called. Once again, welcome to PWU family."
+                       LineHeight="1.4"
+                       FontSize="13.5"
+                       TextColor="#222222"
+                       HorizontalTextAlignment="Justify"/>
+
+            </VerticalStackLayout>
+
+            <VerticalStackLayout HorizontalOptions="Start" Margin="0,20,0,10" Spacing="1">
+
+                <Image Source="president_signature.png" 
+                       HeightRequest="55" 
+                       WidthRequest="180" 
+                       HorizontalOptions="Start"
+                       Margin="5,0,0,-15"/>
+
+                <Label Text="FRANCISCO B. BENITEZ" 
+                       FontSize="14" 
+                       FontAttributes="Bold" 
+                       TextColor="Black"
+                       CharacterSpacing="0.3"/>
+
+                <Label Text="University President" 
+                       FontSize="13" 
+                       TextColor="#555555" 
+                       FontAttributes="Italic"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

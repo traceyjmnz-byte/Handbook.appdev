@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Article1"
+             
+             Title="Article One"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22,25" Spacing="20" HorizontalOptions="Center" MaximumWidthRequest="650">
+
+            <Label Text="PART ONE – THE PHILWOMENIAN EDUCATION" 
+                   FontSize="15" 
+                   FontAttributes="Bold" 
+                   TextColor="Black" 
+                   HorizontalOptions="Center" />
+
+            <Label Text="Article One - PWU's Educational Philosophy" 
+                   FontSize="16" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,10"/>
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 1" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. The Vision of the Founders" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The Philippine Women's University (PWU) was founded on the vision of its founders, Francisca Tirona Benitez and Conrado Benitez, who committed themselves to the establishment of an educational institution dedicated to the holistic development of Filipino women. They envisioned a university that would not only provide top-tier academic instruction but would also instill a deep sense of moral, civic, and cultural responsibility. This vision is rooted in the belief that an educated woman is a fundamental pillar of a strong family, an empowered community, and a progressive nation. Over the years, this foundational vision has expanded to include a diverse student body, fostering an environment where all learners can achieve their highest potential." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="b. Educational Mandate" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The university's educational mandate centers on nurturing students to become productive, value-driven, and socially responsible citizens. Grounded in academic excellence and holistic character formation, the mandate requires the institution to offer robust programs that respond to contemporary global challenges while remaining firmly anchored in Filipino identity. It tasks the university with cultivating an atmosphere of critical inquiry, leadership, and professional competence across all levels of study, ensuring that graduates are well-equipped to contribute meaningfully to national development and international cooperation." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="c. Enduring Educational Legacy" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="PWU's educational legacy is defined by its century-long history of empowering individuals through a distinctive blend of academic and practical training. This enduring legacy is characterized by its core values: personal integrity, family solidarity, civic consciousness, and leadership in one's chosen profession. Generations of alumni bear testament to this tradition, carrying forward the flame of knowledge, ethical stewardship, and dedicated service to society, thereby ensuring that the unique spirit of Philwomenian education remains influential and vibrant through changing times." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,10" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 2" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. Our Educational Objectives" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="To realize its educational mission, the University commits itself to the pursuit of the following institutional objectives:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <VerticalStackLayout Margin="25,0,0,0" Spacing="8">
+                    <Label Text="1. To provide a balanced curriculum that combines robust academic theory with rigorous professional apprenticeship and hands-on skill development." HorizontalTextAlignment="Justify" LineHeight="1.3" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. To foster a campus culture that prioritizes spiritual growth, moral fortitude, ethical leadership, and a deep respect for human rights and individual differences." HorizontalTextAlignment="Justify" LineHeight="1.3" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. To implement modern instructional technologies and evidence-based teaching practices that promote independent, critical, and lifelong learning." HorizontalTextAlignment="Justify" LineHeight="1.3" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. To strengthen institutional partnerships with local industries, global educational bodies, and cooperative associations to expand professional pathways for students." HorizontalTextAlignment="Justify" LineHeight="1.3" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="b. Continuing Educational Legacy of Empowering Human Potentials" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The dynamic landscapes of contemporary society demand an education that treats potential not as a fixed resource but as an infinitely expansible capacity. Through its Career Development and Continuing Education Center (CDCEC), the university reaches beyond standard demographic bounds to offer accessible, adaptive educational modules. By providing flexible, competency-based programs alongside traditional university tracks, the institution guarantees that non-traditional students, working professionals, and young learners alike have the tools required to adapt, advance, and assert leadership in their respectivas circles." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="c. Educational Thrusts and Institutional Directions" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The primary strategic thrusts driving current institutional directions focus heavily on structural internationalization, regional accessibility, and digital transformation. The university actively revises internal protocols to embed environmental stewardship, digital literacy, and cultural cosmopolitanism directly within core modules. These institutional directions ensure that whether a student completes a senior high program or completes tertiary specialization, they graduate with an globally competitive profile anchored profoundly in national pride." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,10" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 3" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. Academic Programs at a Glance" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The university provides wide spectrum of comprehensive offerings split strategically between technical-vocational validation tracks, foundational senior high pathways, and multi-disciplinary tertiary programs. Each course is structurally audited to ensure that it matches national training parameters and matches global accreditation frameworks, affording seamless lateral or vertical mobility for the student." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Border Stroke="#D3D3D3" StrokeThickness="1" HorizontalOptions="Center" Margin="0,10" Padding="2" BackgroundColor="White">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="4"/>
+                    </Border.StrokeShape>
+                    <Image Source="phl.jpg" 
+                           HeightRequest="200" 
+                           WidthRequest="320" 
+                           Aspect="AspectFit" />
+                </Border>
+
+                <Label Text="b. Senior High School Curriculum" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The Senior High School (SHS) curriculum serves as an essential bridging infrastructure designed to seamlessly transition intermediate learners into specialized higher education or direct industry entry. Offering foundational academic tracks (such as Accountancy, Business, and Management, General Academic Strands, and Science &amp; Technology options), the curriculum builds an early ethos of inquiry, basic digital proficiency, and critical thinking. It works closely with external technical bodies to incorporate practical workplace simulations into everyday study patterns." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="c. Educational Structure: Competency-Based and Modularized" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="To optimize student throughput and support non-linear learning journeys, the academic framework operates on a highly systemized modular pattern. Course designs isolate clear, practical competencies that students must demonstrate before moving forward. This competency-based design breaks down large, complex fields into manageable, specialized portions, allowing maximum learning flexibility while ensuring that academic evaluation accurately reflects measurable technical skills rather than passive seat-time validation." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

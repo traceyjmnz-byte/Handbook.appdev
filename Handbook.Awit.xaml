@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Awit"
+             
+             Title="Awit ng PWU"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25,30" Spacing="20" HorizontalOptions="Center" MaximumWidthRequest="600">
+
+            <Label Text="AWIT NG PWU" 
+                   FontSize="18" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center"/>
+
+            <BoxView Color="#8B1E1E" HeightRequest="2" WidthRequest="60" HorizontalOptions="Center" Margin="0,0,0,10"/>
+
+            <VerticalStackLayout Spacing="18">
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Mabuhay ang pamantasan natin," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Paraluman ng bayang magiting," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Ang aral mo ay aming susundin," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Karangalan mo ay dadakilain." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Sa silid-aralan at sa laro," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Kami ay laging magkakaisa," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Puso't isipan ay itutuon," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Sa paglingap sa lupang hinirang." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4" BackgroundColor="#FFF5F5" Padding="12">
+                    <Label Text="Koro:" FontAttributes="Bold" HorizontalOptions="Center" FontSize="13" TextColor="#8B1E1E" Margin="0,0,0,4"/>
+                    <Label Text="Philippine Women's University," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="Paaralang minamahal namin," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="Itaas ang iyong watawat," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="Tanglaw ka sa landas natin." HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4" Margin="0,0,0,20">
+                    <Label Text="Katapatan, dunong, at dangal," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Ang handog mo sa aming buhay," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Saan man sa mundo mapadpad," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Salamat sa 'yo, aming gabay." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

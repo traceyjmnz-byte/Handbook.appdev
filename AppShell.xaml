@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Handbook.appdev.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Handbook.appdev" xmlns:handbook="clr-namespace:Handbook.appdev"
+    Shell.FlyoutBehavior="Flyout"
+    FlyoutBackgroundColor="White">
+
+    <Shell.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Grid" x:Key="FlyoutItemLayoutStyle">
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Selected">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#E8E0F5" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="Transparent" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+        </ResourceDictionary>
+    </Shell.Resources>
+
+    <Shell.FlyoutHeader>
+        <Grid BackgroundColor="#8B1E1E" Padding="20" RowDefinitions="Auto, Auto" ColumnDefinitions="*">
+            <Image Source="logo.png" HeightRequest="65" WidthRequest="65" HorizontalOptions="Start" Margin="5,10,0,10"/>
+            <Label Grid.Row="1" Text="The Philippine Women's University&#10;Student Handbook" TextColor="White" FontSize="13" FontAttributes="Bold" LineHeight="1.2" Margin="5,0,0,5"/>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <Shell.ItemTemplate>
+        <DataTemplate>
+            <Grid Style="{StaticResource FlyoutItemLayoutStyle}" ColumnDefinitions="*" HeightRequest="48" Padding="20,0">
+                <Label Text="{Binding Title}" TextColor="#1A1A1A" FontAttributes="Bold" FontSize="13.5" VerticalOptions="Center"/>
+            </Grid>
+        </DataTemplate>
+    </Shell.ItemTemplate>
+
+    <FlyoutItem Title="Home">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="President's Message">
+        <ShellContent ContentTemplate="{DataTemplate local:President}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Table of Contents">
+        <ShellContent ContentTemplate="{DataTemplate local:Contents}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Article One">
+        <ShellContent ContentTemplate="{DataTemplate local:Arct1}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Article Two">
+        <ShellContent ContentTemplate="{DataTemplate local:Arct2}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Article Three">
+        <ShellContent ContentTemplate="{DataTemplate local:Arct3}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Article Four">
+        <ShellContent ContentTemplate="{DataTemplate local:Arct4}" />
+    </FlyoutItem>
+
+
+
+    <FlyoutItem Title="University Prayer">
+        <ShellContent ContentTemplate="{DataTemplate local:Prayer}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="University Hymn">
+        <ShellContent ContentTemplate="{DataTemplate local:Hymn}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Awit Ng Pamantasan">
+        <ShellContent ContentTemplate="{DataTemplate local:Awit}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Institutional Profile">
+        <ShellContent Title="Mission &amp; Vision" ContentTemplate="{DataTemplate local:MisVis}" />
+        <ShellContent Title="Our History" ContentTemplate="{DataTemplate local:History}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Academic Enrollment">
+        <ShellContent Title="Admissions Info" ContentTemplate="{DataTemplate local:Add}" />
+        <ShellContent Title="Grading Scale" ContentTemplate="{DataTemplate local:Academic}" />
+    </FlyoutItem>
+</Shell>

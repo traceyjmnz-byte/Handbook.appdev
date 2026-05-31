@@ -1,0 +1,525 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HandBook.Article2"
+             
+             Title="Article Two"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,25" Spacing="22" HorizontalOptions="Center" MaximumWidthRequest="700">
+
+            <Label Text="ARTICLE 2 – ACADEMIC POLICIES AND OPERATIONAL PROCEDURES" 
+                   FontSize="15" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"/>
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 1" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="ADMISSION POLICIES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The Philippine Women’s University is committed to academic excellence and social responsibility. In turn, the University requires from its students a pledge to uphold the academic standards of the University as well as its social and cultural traditions." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="In accordance with the academic standards it has set for itself, the University reserves the right to select students for admission. In general, students to be admitted are those with qualities of character, intellect and personality appropriate to the academic program they have selected." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <Label Text="ADMISSION REQUIREMENTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="5">
+                    <Label Text="1. For Senior High School &amp; College Entry:" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <VerticalStackLayout Margin="15,0,0,0" Spacing="3">
+                        <Label Text="• Two (2) copies of Birth Certificate-NSO Certified" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Three (4) ID pictures 2x2" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Form 9 or its equivalent Form 10" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Original Good Moral Certificate from the High School Principal or Guidance Counselor" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Diagnostic Test" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Interview" FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Margin="15,10,0,0" Spacing="5">
+                    <Label Text="2. For Transfer Students or Second Coursers:" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <VerticalStackLayout Margin="15,0,0,0" Spacing="3">
+                        <Label Text="• Certificate of Transfer Credential and True Copy of Grades for evaluation purposes" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Official Transcript of Records must be valid for transfer, with the original copy signed by the Registrar and affix with school seal." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Colored ID photo with red background in corporate attire, five (5) copies, 1½” x 1½”" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Good Moral Certificate from the Dean or Guidance Counselor of the last school attended." FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Margin="15,10,0,0" Spacing="5">
+                    <Label Text="3. For Married Female Students:" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <VerticalStackLayout Margin="15,0,0,0" Spacing="3">
+                        <Label Text="• 2 photocopies of Married Contract" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Photocopy of Birth Certificate" FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Margin="15,10,0,0" Spacing="5">
+                    <Label Text="4. For Foreign Students:" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <VerticalStackLayout Margin="15,0,0,0" Spacing="4">
+                        <Label Text="• Must see the Branch Registrar before enrollment." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Five (5) copies of the Student’s Personal History Statement (PHS) duly signed by him/her, both in English and in his/her national alphabet accompanied by his/her personal seal, if any, and containing, among others, his/her left and right thumbprints and a 1½”x1½” inch photograph on plain white background taken not more than six months prior to submission." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Transcript of Records/Scholastic Records duly authenticated by the Philippine Foreign Service Post located in the student applicant’s country of origin or legal residence." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• A notarized Affidavit of Support including bank statements or notarized notice of grant for institutional scholars to cover expenses for the student’s accommodation and subsistence, as well as school dues and other incidental expenses." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Photocopy of data page of student’s passport showing date and place of birth, and birth certificate or its equivalent duly authenticated by the Philippine Foreign Service Post." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Margin="15,10,0,0" Spacing="5">
+                    <Label Text="5. For Cross Enrollees:" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <VerticalStackLayout Margin="15,0,0,0" Spacing="3">
+                        <Label Text="• Permit to cross enroll" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Colored ID photo with red background (2 copies 1½” x 1½”)" FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Good Moral Certificate from the Dean or Guidance Counselor" FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 2" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. SELECTIVE RETENTION POLICY" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="1. The open admission policy of the University is complemented by its selective retention policy, which assures the students who continue to pursue their studies at the University meet the University’s standards and criteria as set by the various programs and departments where they seek to enroll." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Any student who accumulates four (4) failed subjects, including W/F’s, is automatically put on probation for the coming semester and will be allowed to enroll with a reduction of at least three (3) units from the normal load. Another failure will mean the student will be required to either shift to another program/course in the University or seek enrolment elsewhere." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="b. ACADEMIC PROBATION" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <Label Text="A student with failing marks in the preceding term may not be enrolled without prior clearance from the Dean/ Academic Head/Coordinator who determines whether one will be accepted on probation with a reduced load. The probation may be lifted if a student passes the given load satisfactorily." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,0"/>
+
+                <Label Text="c. INCOMPLETE GRADES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <Label Text="Faculty members may no longer give INCOMPLETE GRADES for the Finals." 
+                       FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,0,0,0"/>
+
+                <Label Text="d. REPETITION OF SUBJECTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <Label Text="Students who fail in any subject will be required to repeat that subject as soon as it is offered. Failure to do so will automatically put the student on probation for the next semester, with a reduced load." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,10"/>
+
+                <Border Stroke="#D3D3D3" StrokeThickness="1" Padding="15" BackgroundColor="#FAF9F5" Margin="15,0,0,0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="4"/>
+                    </Border.StrokeShape>
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Rules of attendance in Clinical Duties and Related Learning Experience" FontAttributes="Bold" FontSize="13.5" TextColor="Black" HorizontalOptions="Center"/>
+                        <Grid ColumnDefinitions="*, Auto, *" HorizontalOptions="Center" WidthRequest="300" Margin="0,5,0,0">
+                            <Label Text="2 late(s)" FontAttributes="Bold"/>
+                            <Label Grid.Column="1" Text="=" Margin="10,0"/>
+                            <Label Grid.Column="2" Text="1 absent"/>
+
+                            <Label Grid.Row="1" Text="1 absent (excused)" FontAttributes="Bold"/>
+                            <Label Grid.Row="1" Grid.Column="1" Text="=" Margin="10,0"/>
+                            <Label Grid.Row="1" Grid.Column="2" Text="1 make-up duties"/>
+
+                            <Label Grid.Row="2" Text="1 absent (unexcused)" FontAttributes="Bold"/>
+                            <Label Grid.Row="2" Grid.Column="1" Text="=" Margin="10,0"/>
+                            <Label Grid.Row="2" Grid.Column="2" Text="3 make-up duties"/>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 3" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. STUDY LOAD OF STUDENTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="“Study Load” refers to the number of courses, credits or hours for which the student is registered. A student’s load may include co-curricular activity. The University’s co-curricular program is presented in another section of this handbook." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="25,0,0,0" Spacing="6">
+                    <Label Text="1. As a general rule, no student is given a subject load in excess of the regular load. The sequence of subjects as prescribed in the curriculum should be followed. Subjects taken without having finished the pre-requisites will not be credited." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Only graduating students may be permitted a load of six (6) units in excess of the regular load with prior approval of the Dean/Registrar." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Graduating students may be allowed to cross enroll, provided the total load does not exceed the regular load and the subject is not offered at PWU." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. Graduating students should fulfill residence requirements. They should have earned at least 50% of the total number of units required of the course and 75% of their major area at PWU." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="b. CHANGE IN PROGRAM OF STUDY (COURSE)" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="6">
+                    <Label Text="1. A student who desires to shift from one course to another should present a parent’s or guardian’s permit to the Registrar who gives the approval. He/she will expect a delay in graduation when such change is affected." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. No shifting of course will be allowed after the close of the registration period." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. A student is responsible for subjects prescribed in the curriculum of the course in which he/she is enrolled." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="c. CHANGE OF SUBJECTS, SCHEDULE AND DROPPING OF SUBJECTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="6">
+                    <Label Text="1. Official dropping of subjects and/or changing of schedule is allowed only up to the first two weeks of classes. Application for such dropping/changing should be made using the forms available at the Registrar’s office, subject to the Dean’s/Director’s and Registrar’s approval." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. A student may change his/her schedule of classes only when a academic conflict arises and only upon approval of the Academic Head/Dean and Registrar." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. A student unofficially dropping the subject after the given period will be given a failing grade." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. Refunds, if any, are subject to the policies enforced by the Accounting Office." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="5. A student who has officially dropped a subject must present the required slip to his/her instructor for proper recording. Failure to do so may result in the Instructor giving the student a failing grade." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="d. ACADEMIC COUNSELING" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="6">
+                    <Label Text="1. The Guidance Office also has a program of Peer Counseling where students who have difficulties in some of their subjects may be assisted by their peers." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Finally, the Deans/Academic Heads/Coordinators also provide their students academic counseling particularly during enrolment where advice on which subjects to take may be sought." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 4" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+
+                <Label Text="a. CLASS SCHEDULE" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+                <Label Text="The Registrar’s Office, in consultation with the different Deans/Academic Heads/Coordinators, prepares the official schedule of classes. These are posted in prominent places and the students are encouraged to consult them in the preparation of their schedules for the semester." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <Label Text="b. CLASS ATTENDANCE AND ABSENCES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="6">
+                    <Label Text="1. From the very first meeting of every class, students are expected to attend promptly and regularly." FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Classes start promptly five minutes after the hour scheduled for the class. A student is considered late if he/she comes five minutes after the start of classes, and is marked absent if he/she is not in the classroom within the first fifteen (15) minutes of a one-hour period or longer." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Two counts of tardiness are equivalent to one absent. As per DepEd, TESDA and CHED Regulation, absences in a course should not exceed 20% of the equivalent class hours, or two times the number of meetings per week. In excess of the above, the student shall not be given credit for that subject, but is given a mark of W/F (withdrawal failure). Readmission of the student who receives more than two W/F is subject to evaluation by the Academic Head/Dean." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="4. The above mentioned allowable absences cover both excused and unexcused absences. However, absences due to prolonged illness may be given due consideration by the faculty member, upon approval by the Dean/Director." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="5. Absence from class does not excuse the student from any course requirement, or from any work assigned during the absence. Make-up work or independent study may be given to the student at the discretion of the faculty member." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="6. Approved absences do not count towards the number of absences allowed. Approved absences are those authorized by the Dean/Director for participation in official functions of the University and those approved by the Office of Student Affairs for official activities of members of school organizations." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="c. SUSPENSION OF CLASSES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="Suspension of classes due to natural calamities like floods, typhoons and the like, is governed by the Rules and Regulations prescribed by the DepEd and CHED." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="When Signal#2 is raised, there is automatic suspension of classes for High School and Signal#3 for College. Storm signals are raised by PAGASA. Localized suspension of classes can be done by the Mayor of the area or the head of the school (in our case, by the office of the PWU president)." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="If signals are raised when the students are already in school, the students can go home while those waiting for their parents to come shall stay with their teachers in the classroom." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="Parents on their part have the ultimate responsibility of determining whether their children should go to school, even if no order for the suspension of classes has been issued, if they feel that traveling to or from school will place their children at risk." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="Parents are advised to tune in to their radio before 5 a.m. if there is an impending typhoon for possible announcement." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="d. EXAMINATION POLICIES AND PROCEDURES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="6">
+                    <Label Text="1. There are four major examinations during the semester: Prelim, Mid-term Pre-final and Final for College and First Periodic, First Quarter, Second Periodic and Second Quarter for Senior High School." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. The Examination permit (admission slip) is a requirement for taking the examination. This shall be presented to the proctor on the examination day." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. All examinations are to be taken on the dates and hours scheduled." FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <Label Text="e. CREDIT AND GRADING SYSTEM" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,10,0,0"/>
+                <Label Text="For Senior High School (Grades 11 to 12)" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,0,0,0"/>
+                <Label Text="The K to 12 Basic Education Program uses a standards- and competency-based grading system. All grades will be based on the weighted raw score of the learners’ summative assessments. For Senior High School (SHS) follows the different set of weights for each component." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,10"/>
+
+                <Label Text="SHS Component Weights Matrix" FontSize="12" FontAttributes="Bold" TextColor="#555" Margin="15,0,0,0"/>
+                <Grid Margin="15,0,0,10" BackgroundColor="#E5E5E5" RowSpacing="1" ColumnSpacing="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="1.5*"/>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="2*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <BoxView BackgroundColor="#8B1E1E" Grid.ColumnSpan="6" Grid.Row="0"/>
+                    <Label Text="Grade 11/12" Grid.Row="0" Grid.Column="0" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Label Text="Component" Grid.Row="0" Grid.Column="1" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Label Text="Core Subject" Grid.Row="0" Grid.Column="2" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Label Text="Academic Track (Other)" Grid.Row="0" Grid.Column="3" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Label Text="Work Immersion" Grid.Row="0" Grid.Column="4" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Label Text="TVL Track Components" Grid.Row="0" Grid.Column="5" TextColor="White" FontAttributes="Bold" Padding="5" VerticalOptions="Center" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="6"/>
+                    <Label Text="Written Work" Grid.Row="1" Grid.Column="1" Padding="5" FontAttributes="Bold"/>
+                    <Label Text="25%" Grid.Row="1" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="25%" Grid.Row="1" Grid.Column="3" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="35%" Grid.Row="1" Grid.Column="4" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="20%" Grid.Row="1" Grid.Column="5" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="2" Grid.ColumnSpan="6"/>
+                    <Label Text="Performance Task" Grid.Row="2" Grid.Column="1" Padding="5" FontAttributes="Bold"/>
+                    <Label Text="50%" Grid.Row="2" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="45%" Grid.Row="2" Grid.Column="3" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="40%" Grid.Row="2" Grid.Column="4" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="60%" Grid.Row="2" Grid.Column="5" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="6"/>
+                    <Label Text="Quarterly Assessment" Grid.Row="3" Grid.Column="1" Padding="5" FontAttributes="Bold"/>
+                    <Label Text="25%" Grid.Row="3" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="30%" Grid.Row="3" Grid.Column="3" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="25%" Grid.Row="3" Grid.Column="4" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="20%" Grid.Row="3" Grid.Column="5" Padding="5" HorizontalOptions="Center"/>
+                </Grid>
+
+                <Label Text="The grading scale, with its corresponding descriptors, is given at the end of the grade level." 
+                       HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="15,5,0,5"/>
+
+                <Label Text="SHS Performance Descriptor Scale" FontSize="12" FontAttributes="Bold" TextColor="#555" Margin="15,0,0,0"/>
+                <Grid Margin="15,0,0,10" BackgroundColor="#E5E5E5" RowSpacing="1" ColumnSpacing="1" WidthRequest="450" HorizontalOptions="Start">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <BoxView BackgroundColor="#555555" Grid.ColumnSpan="3" Grid.Row="0"/>
+                    <Label Text="DESCRIPTOR" Grid.Row="0" Grid.Column="0" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="GRADING SCALE" Grid.Row="0" Grid.Column="1" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="REMARKS" Grid.Row="0" Grid.Column="2" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="3"/>
+                    <Label Text="Outstanding" Grid.Row="1" Grid.Column="0" Padding="5" Margin="10,0,0,0"/>
+                    <Label Text="90 – 100" Grid.Row="1" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Passed" Grid.Row="1" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="Green" FontAttributes="Bold"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="2" Grid.ColumnSpan="3"/>
+                    <Label Text="Very Satisfactory" Grid.Row="2" Grid.Column="0" Padding="5" Margin="10,0,0,0"/>
+                    <Label Text="85 – 89" Grid.Row="2" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Passed" Grid.Row="2" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="Green" FontAttributes="Bold"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="3"/>
+                    <Label Text="Satisfactory" Grid.Row="3" Grid.Column="0" Padding="5" Margin="10,0,0,0"/>
+                    <Label Text="80 – 84" Grid.Row="3" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Passed" Grid.Row="3" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="Green" FontAttributes="Bold"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="4" Grid.ColumnSpan="3"/>
+                    <Label Text="Fairly Satisfactory" Grid.Row="4" Grid.Column="0" Padding="5" Margin="10,0,0,0"/>
+                    <Label Text="75 – 79" Grid.Row="4" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Passed" Grid.Row="4" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="Green" FontAttributes="Bold"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="5" Grid.ColumnSpan="3"/>
+                    <Label Text="Did Not Meet Expectations" Grid.Row="5" Grid.Column="0" Padding="5" Margin="10,0,0,0" TextColor="#A32626"/>
+                    <Label Text="Below 75" Grid.Row="5" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Failed" Grid.Row="5" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="#A32626" FontAttributes="Bold"/>
+                </Grid>
+
+                <Label Text="The students will be promoted and retained at the end of the school year with the following guidelines:" 
+                       HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="15,5,0,5"/>
+
+                <Label Text="SHS Promotion Guidelines" FontSize="12" FontAttributes="Bold" TextColor="#555" Margin="15,0,0,0"/>
+                <Grid Margin="15,0,0,15" BackgroundColor="#E5E5E5" RowSpacing="1" ColumnSpacing="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="2.5*"/>
+                        <ColumnDefinition Width="2*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <BoxView BackgroundColor="#555555" Grid.ColumnSpan="3" Grid.Row="0"/>
+                    <Label Text="Learner Profile" Grid.Row="0" Grid.Column="0" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="Requirements" Grid.Row="0" Grid.Column="1" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="Decision" Grid.Row="0" Grid.Column="2" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="3"/>
+                    <Label Text="For Grades 11 to 12 Learners" Grid.Row="1" Grid.Column="0" Grid.RowSpan="4" Padding="8" FontAttributes="Bold" VerticalOptions="Center" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+                    <Label Text="1. Final grade of at least 75 in all areas in a semester" Grid.Row="1" Grid.Column="1" Padding="6" VerticalOptions="Center"/>
+                    <Label Text="Can proceed to the next semester" Grid.Row="1" Grid.Column="2" Padding="6" VerticalOptions="Center" FontAttributes="Bold" TextColor="Green"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="2" Grid.ColumnSpan="2" Grid.Column="1"/>
+                    <Label Text="2. Did not meet expectations in a prerequisite subject in a learning area" Grid.Row="2" Grid.Column="1" Padding="6" VerticalOptions="Center"/>
+                    <Label Text="Must pass remedial classes for failed competencies in the subject before being allowed to enroll in the higher-level subject" Grid.Row="2" Grid.Column="2" Padding="6" VerticalOptions="Center" TextColor="#A32626"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="2" Grid.Column="1"/>
+                    <Label Text="3. Did Not Meet Expectation in any subject or learning area at the end of the semester" Grid.Row="3" Grid.Column="1" Padding="6" VerticalOptions="Center"/>
+                    <Label Text="Must pass remedial classes for failed competencies in the subjects or learning areas to be allowed to enroll in the next semester. Otherwise the learner must retake the subjects failed." Grid.Row="3" Grid.Column="2" Padding="6" VerticalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="4" Grid.ColumnSpan="2" Grid.Column="1"/>
+                    <Label Text="4. Must pass all subjects or learning areas in Senior High School" Grid.Row="4" Grid.Column="1" Padding="6" VerticalOptions="Center"/>
+                    <Label Text="Earn the Senior High School Certificate" Grid.Row="4" Grid.Column="2" Padding="6" VerticalOptions="Center" FontAttributes="Bold" TextColor="Blue"/>
+                </Grid>
+
+                <Label Text="For Tertiary" FontAttributes="Bold" FontSize="14" TextColor="Black" Margin="15,10,0,0"/>
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="1. The grading system at PWU is based on the quality of student’s work. Analysis of the quality of performance takes into consideration the recitations, quizzes, reports, term papers and examinations which generally are indicators of the mastery of a particular subject matter. Attitude towards learning as indicated by classroom behavior is likewise taken into consideration." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="The cumulative grading system is applied in grading students, thus," FontSize="13.5" FontAttributes="Bold" TextColor="Black" Margin="0,5,0,0"/>
+
+                    <Border Stroke="#D3D3D3" StrokeThickness="1" BackgroundColor="#FAF9F5" Padding="12" HorizontalOptions="FillAndExpand">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="4"/>
+                        </Border.StrokeShape>
+                        <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                            <Label Text="Prelim Grade = Preliminary Period Performance (Prelim Exam + Classroom Performance)" FontSize="13" FontAttributes="Bold" HorizontalTextAlignment="Center"/>
+                            <Label Text="Midterm Grade = [ Prelim Grade + 2(Midterm Performance) ] / 3" FontSize="13" FontAttributes="Bold" HorizontalTextAlignment="Center" TextColor="#8B1E1E"/>
+                            <Label Text="Prefinal Grade = [ Midterm Grade + 2(Prefinal Performance) ] / 3" FontSize="13" FontAttributes="Bold" HorizontalTextAlignment="Center" TextColor="#8B1E1E"/>
+                            <Label Text="Final Grade = [ Prefinal Grade + 2(Final Performance) ] / 3" FontSize="13" FontAttributes="Bold" HorizontalTextAlignment="Center" TextColor="#8B1E1E"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label Text="2. Grades are forwarded by the faculty to the Office of the Registrar three (3) days after the examination." FontSize="13.5" TextColor="#222" Margin="0,5,0,0"/>
+                    <Label Text="3. The following grading system is used by the University:" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+                <Label Text="Tertiary Grading Scale &amp; Equivalence" FontSize="12" FontAttributes="Bold" TextColor="#555" Margin="15,5,0,0"/>
+                <Grid Margin="15,0,0,15" BackgroundColor="#E5E5E5" RowSpacing="1" ColumnSpacing="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="1.5*"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <BoxView BackgroundColor="#8B1E1E" Grid.ColumnSpan="3" Grid.Row="0"/>
+                    <Label Text="GRADE" Grid.Row="0" Grid.Column="0" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="PERCENTAGE EQUIVALENT" Grid.Row="0" Grid.Column="1" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+                    <Label Text="REMARKS" Grid.Row="0" Grid.Column="2" TextColor="White" FontAttributes="Bold" Padding="6" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="3"/>
+                    <Label Text="1.0" Grid.Row="1" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="95 – 100" Grid.Row="1" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Excellent" Grid.Row="1" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="2" Grid.ColumnSpan="3"/>
+                    <Label Text="1.25" Grid.Row="2" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="91 – 94" Grid.Row="2" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Very Good" Grid.Row="2" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="3"/>
+                    <Label Text="1.5" Grid.Row="3" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="87 – 90" Grid.Row="3" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Very Good" Grid.Row="3" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="4" Grid.ColumnSpan="3"/>
+                    <Label Text="1.75" Grid.Row="4" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="84 – 86" Grid.Row="4" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Good" Grid.Row="4" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="5" Grid.ColumnSpan="3"/>
+                    <Label Text="2.0" Grid.Row="5" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="81 – 83" Grid.Row="5" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Good" Grid.Row="5" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="6" Grid.ColumnSpan="3"/>
+                    <Label Text="2.25" Grid.Row="6" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="78 – 80" Grid.Row="6" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Satisfactory" Grid.Row="6" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="7" Grid.ColumnSpan="3"/>
+                    <Label Text="2.5" Grid.Row="7" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="75 – 77" Grid.Row="7" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Satisfactory" Grid.Row="7" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="8" Grid.ColumnSpan="3"/>
+                    <Label Text="3.0" Grid.Row="8" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="70 – 74" Grid.Row="8" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Fair / Pass" Grid.Row="8" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="Green"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="9" Grid.ColumnSpan="3"/>
+                    <Label Text="5.0" Grid.Row="9" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold" TextColor="#A32626"/>
+                    <Label Text="Below 70" Grid.Row="9" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Failure" Grid.Row="9" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="#A32626" FontAttributes="Bold"/>
+
+                    <BoxView BackgroundColor="#FAF9F5" Grid.Row="10" Grid.ColumnSpan="3"/>
+                    <Label Text="W" Grid.Row="10" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold"/>
+                    <Label Text="Withdrawn officially" Grid.Row="10" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Dropped" Grid.Row="10" Grid.Column="2" Padding="5" HorizontalOptions="Center"/>
+
+                    <BoxView BackgroundColor="White" Grid.Row="11" Grid.ColumnSpan="3"/>
+                    <Label Text="W/F" Grid.Row="11" Grid.Column="0" Padding="5" HorizontalOptions="Center" FontAttributes="Bold" TextColor="#A32626"/>
+                    <Label Text="Withdrawn due to absences / unofficial" Grid.Row="11" Grid.Column="1" Padding="5" HorizontalOptions="Center"/>
+                    <Label Text="Failure" Grid.Row="11" Grid.Column="2" Padding="5" HorizontalOptions="Center" TextColor="#A32626" FontAttributes="Bold"/>
+                </Grid>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 5" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="RANKING PROCEDURES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="1. For Senior High School (Grades 11 and 12)" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,0,0,0"/>
+                <Label Text="The determination of honors and ranking among Senior High School learners follows the official DepEd orders and institutional guidelines. Candidates for honors must have spent their entire Grade 11 and Grade 12 residency at the University without any records of behavioral or academic infractions. Final computations are handled systematically through the consolidated scholastic system." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="20,0,0,5"/>
+
+                <Label Text="2. For Tertiary" FontAttributes="Bold" FontSize="13.5" TextColor="Black" Margin="15,5,0,0"/>
+                <Label Text="At the end of each semester, the academic performance of every undergraduate student is evaluated. Students who excel academically are recognized through placement on the following honor lists:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="20,0,0,5"/>
+
+                <VerticalStackLayout Margin="25,0,0,0" Spacing="10">
+                    <Label Text="a. University Scholars" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E"/>
+                    <Label Text="Students who obtain a Weighted Average Grade (WAG) of 1.0 to 1.25 with no grade below 2.0 in any academic subject, and carrying a full academic load prescribed by the curriculum for that specific semester, qualify as University Scholars. They are entitled to full tuition discounts as approved by the administration." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+
+                    <Label Text="b. College Scholars" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E"/>
+                    <Label Text="Students who obtain a Weighted Average Grade (WAG) of 1.26 to 1.50 with no grade lower than 2.25 in any academic subject, and carrying a regular study load, qualify as College Scholars. They are granted a partial tuition fee waiver matching institutional parameters." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+
+                    <Label Text="c. Dean's List" FontAttributes="Bold" FontSize="13" TextColor="#8B1E1E"/>
+                    <Label Text="The Dean's List includes students who maintain a high level of performance throughout the term, maintaining a minimum grade average determined by their specific department, with no failures, dropped courses, or incomplete statuses." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 6" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="GRADUATION" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="8">
+                    <Label Text="a. Candidates for Graduation" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="A student who has satisfactorily completed all the academic requirements, structural apprenticeships, and industry immersions prescribed in the curriculum is considered a candidate for graduation. Candidates must clear all deficiencies (academic, financial, and documentary) with the Office of the Registrar at least one month before the scheduled commencement exercises." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,5"/>
+
+                    <Label Text="b. Graduation Honors" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Latin honors (Summa Cum Laude, Magna Cum Laude, and Cum Laude) are awarded to graduating tertiary students who achieve outstanding Cumulative Weighted Averages over their entire stay at the University. To qualify, a student must have completed at least 75% of their total required units at PWU and must not have received a failing grade or serious disciplinary penalty in any school term." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,5"/>
+
+                    <Label Text="c. Alumni Induction" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="All graduating students are required to join the official PWU Alumni Association. Induction into the association takes place prior to or during the formal graduation ceremony to ensure graduates maintain an unbroken relationship with their Alma Mater." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,5"/>
+
+                    <Label Text="d. Transfer Credentials and Transcript of Records" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Official Transcripts of Record (TOR), Diplomas, and Honorable Dismissal clearances are issued only by the Registrar's Office upon completion of a student clearance routing process showing that all financial liabilities and library balances have been fully settled." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,30">
+                <Label Text="Section 7" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="POLICIES RELATED TO PAYMENT OF SCHOOL FEES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <VerticalStackLayout Margin="15,0,0,0" Spacing="10">
+                    <Label Text="a. Mode of Paying Tuition and Other Fees" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Fees may be settled on a cash basis upon enrollment or through designated installment channels provided by the Accounting Office. All payments must be made directly through authorized bank accounts or campus cashier counters." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,2"/>
+
+                    <Label Text="b. Installment Basis" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="For students paying on installment plans, payments are split into specific installments corresponding to major testing blocks (Prelims, Midterms, Pre-finals, and Finals). Installment payments must be settled on or before the set deadlines to avoid delays in obtaining test admission slips." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,2"/>
+
+                    <Label Text="c. Student Eligibility and Voucher Value" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Senior High School students using DepEd vouchers must submit their eligibility certificates upon initial enrollment. The monetary value of the voucher will be deducted directly from the total tuition charges, leaving any remaining balances to be settled by the parent or guardian." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,2"/>
+
+                    <Label Text="d. Unpaid Bills / Outstanding Balances" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="Students with outstanding balances will not be permitted to view final grade entries or request official scholastic documentation until all accounts are fully resolved." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,2"/>
+
+                    <Label Text="e. Refunds" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="A student who officially withdraws from the University within the first two weeks of classes may apply for a tuition fee refund, subject to administrative charges. No refunds will be issued for withdrawals made after the second week of a regular term." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,2"/>
+
+                    <Label Text="f. Discounts" FontAttributes="Bold" FontSize="13.5" TextColor="Black"/>
+                    <Label Text="The University offers corporate, family, sibling, and academic scholarship discounts. Applications for discounts must be submitted to the Accounting Office during the registration block of each semester; retrospective discount processing is not allowed." HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="10,0,0,0"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

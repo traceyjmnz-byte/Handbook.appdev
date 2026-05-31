@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Hymn"
+             
+             Title="PWU Hymn"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25,30" Spacing="20" HorizontalOptions="Center" MaximumWidthRequest="600">
+
+            <Label Text="PWU HYMN" 
+                   FontSize="18" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center"/>
+
+            <BoxView Color="#8B1E1E" HeightRequest="2" WidthRequest="60" HorizontalOptions="Center" Margin="0,0,0,10"/>
+
+            <VerticalStackLayout Spacing="18">
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Loyal daughters, true and brave," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Sing we of our modern school," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Where the standard high is raised," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Under noble, righteous rule." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="To the alma mater dear," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Pledge we now our heart and hand," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="May her influence far and near," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Spread across our native land." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4" BackgroundColor="#FAF9F5" Padding="12">
+                    <Label Text="Chorus:" FontAttributes="Bold" HorizontalOptions="Center" FontSize="13" TextColor="#8B1E1E" Margin="0,0,0,4"/>
+                    <Label Text="Philippine Women's University," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="The school of our hopes and pride," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="With thy banner floating high," HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                    <Label Text="Be our beacon and our guide." HorizontalTextAlignment="Center" FontSize="14.5" FontAttributes="Bold" TextColor="Black"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="In the classroom, on the field," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Wherever duty lines may call," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="To thy precepts we shall yield," HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                    <Label Text="Giving honor, life, and all." HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222"/>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

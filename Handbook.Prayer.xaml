@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Prayer"
+             
+             Title="University Prayer"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25,30" Spacing="20" HorizontalOptions="Center" MaximumWidthRequest="600">
+
+            <Image Source="ic_prayer.png" HeightRequest="60" WidthRequest="60" HorizontalOptions="Center" Margin="0,0,0,5"/>
+
+            <Label Text="THE UNIVERSITY PRAYER" 
+                   FontSize="16" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"/>
+
+            <BoxView Color="#8B1E1E" HeightRequest="2" WidthRequest="80" HorizontalOptions="Center" Margin="0,0,0,10"/>
+
+            <VerticalStackLayout Spacing="16" HorizontalOptions="FillAndExpand">
+
+                <Label Text="Almighty God, Creator of the Universe, and Source of all wisdom and light, we lift our hearts to You as we gather today within the walls of this beloved institution."
+                       HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222" LineHeight="1.4"/>
+
+                <Label Text="Grant us, we beseech You, the grace to seek knowledge with humility, to look for truth with an open mind, and to use our learning for the service of our fellowmen and the glory of Your Name."
+                       HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222" LineHeight="1.4"/>
+
+                <Label Text="Bless the Philippine Women's University, its administrators, faculty, staff, and students. May the ideals of moral integrity, academic excellence, and social responsibility guide our everyday actions."
+                       HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222" LineHeight="1.4"/>
+
+                <Label Text="Help us to foster a community of peace, mutual respect, and unity, ever mindful of our calling to be a source of strength and inspiration to our country and the world."
+                       HorizontalTextAlignment="Center" FontSize="14.5" TextColor="#222" LineHeight="1.4"/>
+
+                <Label Text="Amen."
+                       HorizontalOptions="Center" FontAttributes="Bold" FontSize="15" TextColor="Black" Margin="0,10,0,0"/>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

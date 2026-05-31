@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Handbook.Article4"
+             
+             Title="Article Four"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,25" Spacing="22" HorizontalOptions="Center" MaximumWidthRequest="700">
+
+            <Label Text="ARTICLE 4 – STUDENT ORGANIZATIONS, CO-CURRICULAR ACTIVITIES, AND PUBLICATIONS" 
+                   FontSize="15" 
+                   FontAttributes="Bold" 
+                   TextColor="#8B1E1E" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"/>
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 1" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="SUPERVISION OF STUDENT ORGANIZATIONS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="All student organizations, assemblies, interest clubs, and cultural groups operating inside the Philippine Women's University are under the direct supervision and regulatory framework of the Office of Student Affairs (OSA). No group or alliance may organize activities, recruit members, or collect operational fees without active institutional recognition." 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. The Office of Student Affairs handles the structural evaluations, annual renewals, and performance monitoring of all recognized groups." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Every organization must align its target objectives with the core values, visionary legacy, and academic standards of the University." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Unrecognized or underground groups, fraternities, and sororities are strictly banned from operating on campus or using the University name in external venues." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 2" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="REQUIREMENTS FOR ACCREDITATION AND RENEWAL" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="To obtain or maintain an active operational status, student organizations must submit the following compilation folders before the Office of Student Affairs within the first four weeks of the first semester:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <Border Stroke="#D3D3D3" StrokeThickness="1" Margin="15,0,0,5" BackgroundColor="#FAF9F5" Padding="12">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="• Constitution and By-Laws: A clear outline governing the operational structure, mission statements, and administrative voting methods." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Roster of Officers and Members: A complete listing containing names, student ID numbers, course lines, and active signatures of at least fifteen (15) members." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Annual Calendar of Activities: A matrix mapping out planned seminars, campus events, outreach projects, and estimated operational windows." FontSize="13.5" TextColor="#222"/>
+                        <Label Text="• Faculty Advisor Acceptance Form: Written commitment from a full-time university faculty member willing to oversee and guide the organization's actions." FontSize="13.5" TextColor="#222"/>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 3" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="QUALIFICATIONS OF STUDENT OFFICERS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Students who wish to run for office or assume executive leadership roles within student organizations, including the Supreme Student Government (SSG) or academic societies, must meet the following metrics:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="a. Academic Status: Must carry a regular study load prescribed by the curriculum and have spent at least one full academic year of residency at PWU before election." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="b. Grade Requirements: Must maintain a cumulative grade point average without any failing grades (5.0), unresolved incomplete statuses, or unofficial drop records." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="c. Disciplinary Record: Must have a clean behavior file with no history of major or grave offenses listed under the student disciplinary registry." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 4" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="APPROVAL ROUTING FOR CAMPUS EVENTS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="No activity, seminar, assembly, or fundraiser may be carried out without a verified activity permit. The approval sequence follows these progress stages:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="10">
+                    <HorizontalStackLayout Spacing="10">
+                        <BoxView Color="#8B1E1E" WidthRequest="24" HeightRequest="24" CornerRadius="12" HorizontalOptions="Center" VerticalOptions="Center"/>
+                        <Label Text="1. Proposal Creation" FontAttributes="Bold" FontSize="13.5" VerticalOptions="Center" TextColor="Black"/>
+                    </HorizontalStackLayout>
+                    <Label Text="The student officers construct a formal project proposal detailed with mechanics, resource requirements, and target participant estimates. This must carry the signature of the Faculty Advisor." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="34,0,0,5"/>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <BoxView Color="#8B1E1E" WidthRequest="24" HeightRequest="24" CornerRadius="12" HorizontalOptions="Center" VerticalOptions="Center"/>
+                        <Label Text="2. OSA Filing and Venue Clearance" FontAttributes="Bold" FontSize="13.5" VerticalOptions="Center" TextColor="Black"/>
+                    </HorizontalStackLayout>
+                    <Label Text="The proposal is submitted to the Office of Student Affairs at least two weeks before the event. If the event requires physical spaces (audiovisuals, gyms, or grounds), a venue booking slip must be cleared simultaneously." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="34,0,0,5"/>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <BoxView Color="#8B1E1E" WidthRequest="24" HeightRequest="24" CornerRadius="12" HorizontalOptions="Center" VerticalOptions="Center"/>
+                        <Label Text="3. Final Executive Sanction" FontAttributes="Bold" FontSize="13.5" VerticalOptions="Center" TextColor="Black"/>
+                    </HorizontalStackLayout>
+                    <Label Text="For large-scale gatherings, external resource invitations, or off-campus trips, the proposal is routed to the Dean of Academic Affairs and the Office of the Vice President for final operational approval." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222" Margin="34,0,0,0"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 5" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="FINANCIAL MANAGEMENT AND AUDITING POLICIES" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Student organizations are completely accountable for operational collection funds, registration assets, and membership contributions. Strict financial compliance regulations are maintained:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="• Official Receipts: Organizations must issue acknowledged paper receipts or track entries system-wide for any collected seminar fees or membership collections." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Audited Financial Reports: The organization's treasurer must file a detailed statement of revenues and expenses before the Office of Student Affairs at the mid-point and conclusion of each school term." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Disciplinary Sanctions for Mismanagement: Any verified instance of fund misdirection, unliquidated expense gaps, or illegal asset use will cause immediate suspension of the group's recognition status, alongside administrative charges for involved individuals." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 6" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="OFF-CAMPUS TRIPS AND OUTREACH SCHEDULING" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Co-curricular activities taking place outside the immediate vicinity of the University campus—including field studies, sports competitions, community outreach programs, and industrial immersions—must meet strict safety regulations:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. Written Parent Waivers: Every participant must submit a signed parent or guardian consent waiver form to the faculty-in-charge at least three days before departures. Digital check copies or verbal permissions are not accepted." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Faculty Accompaniment: No off-campus activity may take place without the physical accompaniment and supervisor tracking of the designated Faculty Advisor or assigned academic head." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Safety Regulations: Transportation details, venue safety layouts, emergency medical protocols, and local clearance copies must be built directly into the proposal file submitted before the administration." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,30">
+                <Label Text="Section 7" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="CAMPUS STUDENT PUBLICATIONS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The official student publications of the Philippine Women's University serve as open forums for free expression, creative writing, and academic journalism, governed by the Campus Journalism Act of 1991 (Republic Act No. 7079):" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="• Editorial Board Selection: Admission to the official editorial team is handled through competitive examination matrices supervised by an independent board of judges." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Responsible Journalism Standards: The student publication must adhere to the high morals of journalistic ethics. Libelous text, unverified copy columns, obscene content layouts, or articles inciting campus disruption are barred from print production workflows." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Budget and Funding Allocation: The print production fund is accumulated from student publication fees collected at registration blocks. These assets are managed through audited tracking systems to ensure regular publication cycles." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Section 8" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="PROHIBITED ACTIONS AND UNAUTHORIZED GATHERINGS" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="Recognized student organizations must operate transparently. The following actions are strictly prohibited and will trigger immediate administrative investigation:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="1. Holding secret or unrecorded meetings off-campus without filing a formal security notification and receiving an approved activity permit from the Office of Student Affairs." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="2. Using the official name, seal, or logo vectors of the Philippine Women's University on commercial merchandise, public digital pages, or promotional materials without clear written permission from the University Marketing Office." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="3. Inviting external speakers, political group delegates, or media personalities to campus panel blocks without getting multi-level security clearances from the academic administration at least one week in advance." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <BoxView Color="#E5E5E5" HeightRequest="1" Margin="0,5" />
+
+            <VerticalStackLayout Spacing="12" Margin="0,0,0,40">
+                <Label Text="Section 9" FontAttributes="Bold" FontSize="14" TextColor="Black" />
+                <Label Text="REVOCATION OF ACCREDITATION AND DISBANDMENT" FontAttributes="Bold" FontSize="13.5" TextColor="#8B1E1E" Margin="10,0,0,0"/>
+
+                <Label Text="The Office of Student Affairs reserves the right to suspend or permanently revoke the operational accreditation of any student organization due to a failure to meet basic performance standards or serious rule violations:" 
+                       HorizontalTextAlignment="Justify" LineHeight="1.4" FontSize="13.5" TextColor="#222" Margin="15,0,0,5"/>
+
+                <VerticalStackLayout Margin="20,0,0,0" Spacing="8">
+                    <Label Text="• Inactivity: Failing to host at least two (2) documented campus activities or community service blocks per semester will result in an automatic review of the group's active status." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Violation of Safety Codes: Conducting any activity that endangers the physical safety, moral values, or mental well-being of participants will cause immediate and permanent disbandment." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                    <Label Text="• Failure to Audit: Failing to submit required audited financial tracking reports or failing to clear unresolved fund allocation balance errors within two weeks of a term's conclusion will result in an operational freeze for the following term." HorizontalTextAlignment="Justify" FontSize="13.5" TextColor="#222"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
